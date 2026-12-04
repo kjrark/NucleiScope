@@ -87,6 +87,7 @@ This project may benefit students and researchers learning how to compare classi
 - `app.py` — interactive Streamlit research interface
 - `NucleiScope_Research.ipynb` — notebook with data loading, training, cross-validation, and test evaluation
 - `requirements.txt` — Python dependencies
+- `.streamlit/config.toml` — consistent dark interface theme
 - `cross_validation_results.csv` — saved cross-validation results
 - `test_results.csv` — saved held-out test results
 
